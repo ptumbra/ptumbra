@@ -51,7 +51,7 @@ stops with a message naming the file, so a broken header never ships.
   "width": 1000,
   "height": 300,
   "text": {
-    "title": "hi, i'm tjb",
+    "title": "hi, i'm tim",
     "subtitle": "I build things for your internet"
   },
   "layers": [
