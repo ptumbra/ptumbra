@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "description": "Animated, seasonal header for the tjb GitHub profile README",
-  "engines": { "node": ">=18" },
+  "engines": { "node": ">=24" },
   "scripts": {
     "build": "node build.js",
     "preview": "node build.js --preview",
