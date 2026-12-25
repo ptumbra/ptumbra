@@ -1,0 +1,14 @@
+<style>
+.sun-drift { animation: sun-drift 99s linear infinite; }
+@keyframes sun-drift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-40px); } }
+</style>
+<defs>
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="{{palette.glow}}" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="{{palette.glow}}" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<g class="sun-drift">
+  <circle cx="790" cy="80" r="110" fill="url(#glow)"/>
+  <circle cx="790" cy="80" r="30" fill="{{palette.sun}}"/>
+</g>

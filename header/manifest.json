@@ -1,0 +1,73 @@
+{
+  "width": 1000,
+  "height": 300,
+  "text": {
+    "title": "hi, i'm tjb",
+    "subtitle": "// I build things for your internet"
+  },
+  "layers": [
+    "sky",
+    {
+      "part": "stars",
+      "modes": [
+        "night"
+      ]
+    },
+    {
+      "part": "sun",
+      "modes": [
+        "day"
+      ]
+    },
+    {
+      "part": "planets",
+      "modes": [
+        "night"
+      ]
+    },
+    {
+      "part": "moon",
+      "modes": [
+        "night"
+      ]
+    },
+    "clouds",
+    {
+      "part": "mountains",
+      "params": {
+        "layer": "far"
+      }
+    },
+    {
+      "part": "mountains",
+      "params": {
+        "layer": "mid"
+      }
+    },
+    "title",
+    {
+      "part": "mountains",
+      "params": {
+        "layer": "near"
+      }
+    },
+    {
+      "slot": "effect",
+      "params": {
+        "depth": "back"
+      }
+    },
+    {
+      "part": "mountains",
+      "params": {
+        "layer": "front"
+      }
+    },
+    {
+      "slot": "effect",
+      "params": {
+        "depth": "front"
+      }
+    }
+  ]
+}

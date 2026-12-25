@@ -1,0 +1,13 @@
+{
+  "timezone": "America/New_York",
+  "seasons": {
+    "winter": { "from": "12-01", "palette": "winter", "trees": "snowcap", "effect": "snow" },
+    "spring": { "from": "03-01", "palette": "spring", "trees": "cherry",  "effect": "petals" },
+    "summer": { "from": "06-01", "palette": "summer", "trees": "mixed",   "effect": "fireflies" },
+    "fall":   { "from": "09-01", "palette": "fall",   "trees": "foliage", "effect": "leaves" }
+  },
+  "overrides": [
+    { "from": "08-11", "to": "08-13", "effect": ["fireflies", "meteors"], "note": "Perseid meteor shower" },
+    { "from": "12-13", "to": "12-14", "effect": ["snow", "meteors"], "note": "Geminid meteor shower" }
+  ]
+}

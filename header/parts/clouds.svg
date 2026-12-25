@@ -1,0 +1,16 @@
+<style>
+.cloud-1 { animation: cloud-pass 110s linear infinite; }
+.cloud-2 { animation: cloud-pass 160s linear -95s infinite; }
+@keyframes cloud-pass { 0% { transform: translateX(1100px); } 45%, 100% { transform: translateX(-450px); } }
+</style>
+<defs>
+  <g id="puff">
+    <ellipse cx="-40" cy="5" rx="30" ry="18" fill="{{palette.cloudEdge}}"/><ellipse cx="-10" cy="-7" rx="34" ry="24" fill="{{palette.cloudEdge}}"/>
+    <ellipse cx="25" cy="-1" rx="30" ry="20" fill="{{palette.cloudEdge}}"/><ellipse cx="50" cy="7" rx="24" ry="14" fill="{{palette.cloudEdge}}"/>
+    <ellipse cx="-40" cy="8" rx="30" ry="18" fill="{{palette.cloud}}"/><ellipse cx="-10" cy="-4" rx="34" ry="24" fill="{{palette.cloud}}"/>
+    <ellipse cx="25" cy="2" rx="30" ry="20" fill="{{palette.cloud}}"/><ellipse cx="50" cy="10" rx="24" ry="14" fill="{{palette.cloud}}"/>
+    <ellipse cx="5" cy="12" rx="60" ry="14" fill="{{palette.cloud}}"/>
+  </g>
+</defs>
+<g class="cloud-1"><use href="#puff" transform="translate(0 72)"/></g>
+<g class="cloud-2"><use href="#puff" transform="translate(0 118) scale(0.7)"/></g>

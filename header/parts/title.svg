@@ -1,0 +1,7 @@
+<style>
+.title-main { font: 700 44px ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: .5px; animation: title-rise 1.6s ease-out both; }
+.title-sub { font: 400 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; animation: title-rise 1.6s .4s ease-out both; }
+@keyframes title-rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+<text class="title-main" x="60" y="92" fill="{{palette.title}}">{{text.title}}</text>
+<text class="title-sub" x="62" y="124" fill="{{palette.sub}}">{{text.subtitle}}</text>

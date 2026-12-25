@@ -1,0 +1,16 @@
+{
+  "night": {
+    "sky": ["#03070b", "#0c1d28", "#1d3d44"], "far": "#2a4a4a", "mid": "#1c3634", "near": "#122524", "front": "#081312",
+    "treeNear": "#0c1c1b", "treeFront": "#040b0a", "crowns": ["#12302a", "#173a2e", "#0f2622"], "snowcap": "#e6f3ff", "fx": ["#f4ffb0"],
+    "glow": "#d6f0ff", "moon": "#f2f8ff", "earthshine": "#16303a", "sun": "#fffbe8",
+    "title": "#f4fff8", "sub": "#a8e0c0", "cloud": "#142a30", "cloudEdge": "#6f97a0",
+    "water": ["#1d3d44", "#0a1a20"], "shimmer": "#d6f0ff"
+  },
+  "day": {
+    "sky": ["#8ccbe3", "#c6e6e4", "#eef7e6"], "far": "#a9c7b4", "mid": "#7fa58c", "near": "#557f64", "front": "#2c5039",
+    "treeNear": "#2a5238", "treeFront": "#173323", "crowns": ["#4f8a5b", "#3f7a4c", "#5f9a66"], "snowcap": "#ffffff", "fx": ["#f4ffb0"],
+    "glow": "#fffbe0", "moon": "#ffffff", "earthshine": "#c6e6e4", "sun": "#fffbe8",
+    "title": "#13301f", "sub": "#2f6b47", "cloud": "#ffffff", "cloudEdge": "#f1f8f2",
+    "water": ["#a7d8ec", "#6fb3d3"], "shimmer": "#ffffff"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "style": "rolling",
+  "seed": 7,
+  "scale": 1.1,
+  "_help": "Settings for tools/terrain.mjs. style: rolling | ridged | massifs | minimal. seed: re-roll the arrangement. scale: overall mountain height (1 = default)."
+}
