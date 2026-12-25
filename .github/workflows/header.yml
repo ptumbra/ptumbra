@@ -1,0 +1,59 @@
+name: Update header
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # daily at 09:17 UTC (4:17am Eastern in winter): new moon phase, planets and season
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+  push:
+    paths:
+      - "header/**"
+      - "!header/dist/**"   # rebuild when you change a part, palette or config, but not on its own output
+
+permissions:
+  contents: write
+
+concurrency:
+  group: header
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # Pushes to other branches are ignored; works whether your default branch is main or master.
+    if: github.event_name != 'push' || github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build header
+        run: node header/build.js
+
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- header/dist; then
+            echo "Header unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add header/dist
+          git commit -m "Update header for $(date -u +%F)"
+          # If you pushed while this ran, rebase on your commit and rebuild, then try again.
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            echo "Push rejected (attempt $attempt); rebasing on the latest commit and rebuilding."
+            git reset --soft HEAD~1
+            git stash push --quiet -- header/dist
+            git pull --rebase --quiet
+            git stash drop --quiet
+            node header/build.js
+            git add header/dist
+            if git diff --cached --quiet; then echo "Header already up to date."; exit 0; fi
+            git commit -m "Update header for $(date -u +%F)"
+            sleep $((attempt * 5))
+          done
+          echo "Could not push after 3 attempts." >&2
+          exit 1
