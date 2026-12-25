@@ -1,16 +1,64 @@
 {
   "night": {
-    "sky": ["#0a1520", "#1d3644", "#3f6168"], "far": "#47695f", "mid": "#355648", "near": "#26443a", "front": "#152a24",
-    "treeNear": "#1d3830", "treeFront": "#0d1c17", "crowns": ["#c3819f", "#b06f90", "#d497b3"], "snowcap": "#e6f3ff", "fx": ["#e8aac6", "#f3c4d8"],
-    "glow": "#e4f3ff", "moon": "#f4f9ff", "earthshine": "#253b45", "sun": "#fffbea",
-    "title": "#ffffff", "sub": "#f2bcd3", "cloud": "#1d3540", "cloudEdge": "#8fb3bd",
-    "water": ["#3f6168", "#152a30"], "shimmer": "#e4f3ff"
+    "sky": [
+      "#0a1520",
+      "#1d3644",
+      "#3f6168"
+    ],
+    "far": "#47695f",
+    "mid": "#355648",
+    "near": "#26443a",
+    "front": "#152a24",
+    "treeNear": "#1d3830",
+    "treeFront": "#0d1c17",
+    "crowns": [
+      "#c3819f",
+      "#b06f90",
+      "#d497b3"
+    ],
+    "snowcap": "#e6f3ff",
+    "fx": [
+      "#e8aac6",
+      "#f3c4d8"
+    ],
+    "glow": "#e4f3ff",
+    "moon": "#f4f9ff",
+    "earthshine": "#253b45",
+    "sun": "#fffbea",
+    "title": "#ffffff",
+    "sub": "#f2bcd3",
+    "cloud": "#1d3540",
+    "cloudEdge": "#8fb3bd"
   },
   "day": {
-    "sky": ["#9fd6ee", "#d4efef", "#fcf0f4"], "far": "#b9d8bd", "mid": "#93c39b", "near": "#6ea878", "front": "#457d52",
-    "treeNear": "#3f7a50", "treeFront": "#285636", "crowns": ["#f5b3cc", "#f9cadb", "#ef9fbe"], "snowcap": "#ffffff", "fx": ["#f6b8cf", "#fbd5e4"],
-    "glow": "#fffbe6", "moon": "#ffffff", "earthshine": "#d4efef", "sun": "#fffbea",
-    "title": "#1c3a28", "sub": "#c25a86", "cloud": "#ffffff", "cloudEdge": "#fdf2f6",
-    "water": ["#bfe6f2", "#79bfd6"], "shimmer": "#ffffff"
+    "sky": [
+      "#9fd6ee",
+      "#d4efef",
+      "#fcf0f4"
+    ],
+    "far": "#b9d8bd",
+    "mid": "#93c39b",
+    "near": "#6ea878",
+    "front": "#457d52",
+    "treeNear": "#3f7a50",
+    "treeFront": "#285636",
+    "crowns": [
+      "#f5b3cc",
+      "#f9cadb",
+      "#ef9fbe"
+    ],
+    "snowcap": "#ffffff",
+    "fx": [
+      "#f6b8cf",
+      "#fbd5e4"
+    ],
+    "glow": "#fffbe6",
+    "moon": "#ffffff",
+    "earthshine": "#d4efef",
+    "sun": "#fffbea",
+    "title": "#1c3a28",
+    "sub": "#c25a86",
+    "cloud": "#ffffff",
+    "cloudEdge": "#fdf2f6"
   }
 }

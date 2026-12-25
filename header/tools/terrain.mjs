@@ -28,7 +28,6 @@ const LAYERS = {
   mid:  { base: 200, amp: 40, seedOfs: 2 },
   near: { base: 238, amp: 46, seedOfs: 3 },
 };
-const LAKE = { center: 1650, halfWidth: 150, waterY: 277 };
 
 function rng(seed) {
   let s = seed >>> 0;
@@ -104,18 +103,12 @@ for (const [name, L] of Object.entries(LAYERS)) {
   layers[name] = { path: toPath(ys), ys, labels: [] };
 }
 
-// foreground: low forest edge that dips to the lake
+// foreground: low forest edge
 {
   const r = rng(SEED * 101 + 9);
   const roll = fbm(r, { kMin: 3, kMax: 30, beta: 1.6 });
-  const ys = roll.map((v, i) => {
-    let y = 272 - 9 * v;
-    let d = i * STEP - LAKE.center; d = ((d + TILE / 2) % TILE + TILE) % TILE - TILE / 2;
-    const x = Math.abs(d) / LAKE.halfWidth;
-    if (x < 1.6) { const t = x < 1 ? 1 : 1 - (x - 1) / 0.6; const s = t * t * (3 - 2 * t); y = y * (1 - s) + (LAKE.waterY + 2) * s; }
-    return +y.toFixed(1);
-  });
-  layers.front = { path: toPath(ys), ys, labels: [], lake: { name: "lake", x0: LAKE.center - LAKE.halfWidth, x1: LAKE.center + LAKE.halfWidth, y: LAKE.waterY } };
+  const ys = roll.map((v) => +(272 - 9 * v).toFixed(1));
+  layers.front = { path: toPath(ys), ys, labels: [] };
 }
 
 const out = { label: STYLE, style: STYLE, seed: SEED, scale: SCALE, tile: TILE, step: STEP, generated: "tools/terrain.mjs", layers };
