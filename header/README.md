@@ -48,8 +48,12 @@ stops with a message naming the file, so a broken header never ships.
 
 ```json
 {
-  "width": 1000, "height": 300,
-  "text": { "title": "hi, i'm tjb", "subtitle": "// I build things for your internet" },
+  "width": 1000,
+  "height": 300,
+  "text": {
+    "title": "hi, i'm tjb",
+    "subtitle": "I build things for your internet"
+  },
   "layers": [
     "sky",
     { "part": "stars", "modes": ["night"] },
@@ -82,10 +86,20 @@ only appears on summer days.
 {
   "timezone": "America/New_York",
   "seasons": {
-    "winter": { "from": "12-01", "palette": "winter", "trees": "snowcap", "effect": "snow" }
+    "winter": {
+      "from": "12-01",
+      "palette": "winter",
+      "trees": "snowcap",
+      "effect": "snow"
+    }
   },
   "overrides": [
-    { "from": "08-11", "to": "08-13", "effect": ["fireflies", "meteors"], "note": "Perseid meteor shower" }
+    {
+      "from": "08-11",
+      "to": "08-13",
+      "effect": ["fireflies", "meteors"],
+      "note": "Perseid meteor shower"
+    }
   ]
 }
 ```
@@ -116,17 +130,17 @@ Tokens: `{{palette.<key>}}` (arrays by index: `{{palette.sky.0}}`),
 
 **Computed part:** create `parts/birds.js` exporting `(ctx, params) => svgString`. `ctx` holds:
 
-| key | what |
-|---|---|
-| `mode` | `"night"` or `"day"` |
-| `palette` | the colors for this season and mode |
-| `season` | `{ name, palette, trees, effect, … }` after overrides |
-| `date` | `{ y, m, d, mmdd, iso }` in the configured time zone |
-| `moon` | `{ age, phaseAngle, illumination, waxing, name, lon }` |
-| `sky` | `{ sunLon, planets: [{ name, lon, elongation, side }], frame: { hour, label } }` |
-| `skyline` | `data/skyline.json` |
-| `random(name)` | a seeded random generator, so output is stable from build to build |
-| `width`, `height`, `text` | from the manifest |
+| key                       | what                                                                             |
+| ------------------------- | -------------------------------------------------------------------------------- |
+| `mode`                    | `"night"` or `"day"`                                                             |
+| `palette`                 | the colors for this season and mode                                              |
+| `season`                  | `{ name, palette, trees, effect, … }` after overrides                            |
+| `date`                    | `{ y, m, d, mmdd, iso }` in the configured time zone                             |
+| `moon`                    | `{ age, phaseAngle, illumination, waxing, name, lon }`                           |
+| `sky`                     | `{ sunLon, planets: [{ name, lon, elongation, side }], frame: { hour, label } }` |
+| `skyline`                 | `data/skyline.json`                                                              |
+| `random(name)`            | a seeded random generator, so output is stable from build to build               |
+| `width`, `height`, `text` | from the manifest                                                                |
 
 Then add one line to `manifest.json`. You never need to edit `build.js`.
 
