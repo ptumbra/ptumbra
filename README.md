@@ -8,28 +8,35 @@
 
 👋 I'm a tech lead and senior engineer with 20 years of experience. A few anecdotes:
 
-### Sometimes I improve things
+### Thing I've improved
 
-- `tsc` taking forever local and in CI → **35%** faster with no tooling changes
-- `jest` eats all the memory → baseline memory reduced **55%**
+- `tsc` taking forever locally and in CI → **35%** faster with no tooling changes
+- `jest` eating all the memory → baseline memory reduced **55%**
 - Prisma transactions timing out in async jobs → column indexing + transaction refactors cut wall-clock **83%** and flakes to **<1%**
-- Flakey cypress tests that have to run sequentially → new architecture with dynamic dependency seeding in Playwright, flakes **<0.01%**
+- Flaky Cypress tests that had to run sequentially → new Playwright architecture with dynamic dependency seeding, flakes **<0.01%**
 
-### Some things I've built from scratch
+### Things I've built from scratch
 
-- A U.S. embargo control microservice cluster to manage the enterprises embargo requirements
-- MQTT client renderer in React with refreshes every **300ms** and supports up to **20k** topics
-- Modernized an ecommerce site increasing YoY sales **15%** in the first year and delighting customers
+- A U.S. embargo control microservice cluster that manages embargo requirements across the enterprise
+- An MQTT client renderer in React that refreshes every **300ms** across up to **20k** topics
+- A modernized ecommerce site that grew YoY sales **15%** in its first year and delighted customers
 
-### Some things I've broken
+### Things I've broken 😭
 
-- 💀 Deleted our custom EC2 images and needed to rebuild them from scratch
-- 🔥 [Your next disaster] → [what happened next]
+- The build
+- All the tests
+- CI workflow jobs
+- Autoscaler rules
+- Concurrent DB indexes
+- Production (briefly)
+- `package.json`
 
 ### No secrets
 
-Just experience, discipline, and communication. I believe
+Just experience, discipline, and communication. I believe in:
 
-- Software engineering is a people discipline
-- Measuring to remove uncertainty
+- Software engineering as a people discipline
+- Data-driven decisions
 - Cutting waste before expanding capacity
+- Architectural integrity and maintainability come first
+- Deleting code is a feature
